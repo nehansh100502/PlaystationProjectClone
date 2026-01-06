@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="playstation.css" />
+    <!-- font awesome cdn  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- swiper.js cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <header class="sony banner">
+      <div class="sony-logo"></div>
+    </header>
+    <nav class="navbar">
+      <figure class="navbar-logo">
+        <img src="playstation-logo.svg" alt="PlayStation Logo" />
+      </figure>
+      <ul class="navlinks">
+        <li>Games <i class="fa-solid fa-angle-down"></i></li>
+        <li>PS5<i class="fa-solid fa-angle-down"></i></li>
+        <li>PS4<i class="fa-solid fa-angle-down"></i></li>
+        <li>Services<i class="fa-solid fa-angle-down"></i></li>
+        <li>Accessories<i class="fa-solid fa-angle-down"></i></li>
+        <li>News<i class="fa-solid fa-angle-down"></i></li>
+        <li>Store<i class="fa-solid fa-angle-down"></i></li>
+        <li>Support<i class="fa-solid fa-angle-down"></i></li>
+      </ul>
+
+      <aside class="signin-search-wrapper">
+        <button>Sign in</button>
+        <span class="search-icon"></span>
+      </aside>
+    </nav>
+
+    <article class="hero-banner">
+      <!-- <img src="ps-studios.webp" alt="PlayStation Hero Banner" /> -->
+    </article>
+
+    <article class="about-container">
+      <section class="about-ps">
+        <div class="ps-content"></div>
+        <div class="video-container"></div>
+      </section>
+
+      <section class="ceo-container">
+        <figure class="ceo-image">
+          <img src="" />
+        </figure>
+        <div class="ceo-content">
+          "PlayStation Studios is a creator-led organisation. Our collective of
+          studios and teams have built some of the most memorable gaming
+          experiences imaginable. Together, we build worlds."
+          <h3>- Hermen Hulst CEO, Studio Business Group</h3>
+        </div>
+      </section>
+    </article>
+
+    <article class="carousel-container">
+      <h5>From PlayStation Studios</h5>
+      <h2>New releases and upcoming games</h2>
+
+      <!-- slider main container -->
+      <div class="swiper">
+        <div class="swiper-scrollbar">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="astro-bot-keyart-01-en-23may24.webp" />
+                <h3>Until Down astro-bot keyart</h3>
+                <h6>Pre-order now. Release october 4, 2025</h6>
+                <button>Buy Now</button>
+              </div>
+              <div class="swiper-slide">
+                <img src="helldivers-2-keyart-01-en-20jul23.webp" />
+                <h3>Helldivers-2 keyart</h3>
+                <h6>Pre-order now. Release october 4, 2025</h6>
+                <button>Buy Now</button>
+              </div>
+              <div class="swiper-slide">
+                <img src="death-stranding-2-keyart-01-en-22jan24.webp" />
+                <h3>Death-stranding-2 keyart</h3>
+                <h6>Pre-order now. Release october 4, 2025</h6>
+                <button>Add to Wishlist</button>
+              </div>
+              <div class="swiper-slide">
+                <img src="horizon-adventures-keyart-01-en-17may24.webp" />
+                <h3>Horizon-adventures keyart</h3>
+                <h6>Pre-order now. Release october 4, 2025</h6>
+                <button>Add to Wishlist</button>
+              </div>
+              <div class="swiper-slide">
+                <img src="until-daw.webp" />
+                <h3>Until-daw</h3>
+                <h6>Pre-order now. Release october 4, 2025</h6>
+                <button>Pre-order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Navigation -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </article>
+
+    <article class="halldiv">
+      <div class="halldiv-image">
+        <img src="helldivers-2-keyart-01-en-20jul23.webp" alt="Helldivers 2" />
+        <section class="halldiv-content">
+          <h2>Dive into Freedom</h2>
+          <p>
+            Dive into the action with Halldivers 2! Join our community to stay
+            updated on the latest news, exclusive content, and connect with
+            fellow players. Don't miss out on the excitement – sign up today!
+          </p>
+          <button>Join Now</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- swiper script cdn  -->
+    <script type="module">
+      import Swiper from "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.mjs";
+
+      let swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1.5,
+        spaceBetween: 30,
+        centeredSlides: true,
+        loop: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+  </body>
+</html>
