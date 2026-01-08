@@ -57,22 +57,48 @@ margin-left: 490px;
     padding-top: 150px;
 }
 .about-container{
-    background-color: #121314;
+    background-color: #0f0f10;
     min-height: 100vh;
     width: 100%;
     padding:100px 0;
+    color:rgb(245, 240, 240);
 }
+
 .about-ps{
-    width: 70vw;
+    width: 80vw;
     height: 60vh;
-    border: 2px solid white;
+    /* border: 2px solid white; */
     margin: 0 auto;
     display:flex;
+    text-align: center;
+}
+.about-ps h3{
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+.about-ps h6{
+  font-size: 18px;
+  font-weight: 500;
+  opacity: 0.5;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+.about-ps p{
+  color:rgb(251, 252, 252);
+  text-align: left;
+  font-size: 18px;
+  word-spacing: 0.5px;
 }
 .ps-content, .video-container{
-    width: 50%;
+    width: 70%;
     height: 100%;
-    border: 2px solid white;
+
+}
+.video-container{
+  padding: 20px;
+  margin-left: 30px;
 }
 .ceo-container{
     width: 70vw;
@@ -245,6 +271,12 @@ margin-left: 490px;
         padding: 20px;
         border-radius: 8px;
       }
+      .halldiv-content h2{
+        font-size: 36px;
+        font-weight: 500;
+        margin-bottom: 10px;
+        text-align: left;
+      }
       .halldiv-content p{
         text-align: left;
         font-size: 18px;
@@ -262,4 +294,123 @@ margin-left: 490px;
         border-radius: 15px;
         cursor: pointer;
       }
-      
+  /* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Section heading */
+section h2 {
+  font-size: 2rem;
+  font-weight: 200;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual card */
+.grid > div {
+  background-color: #f5f5f5;
+  /* padding: 1.5rem; */
+  text-align: center;
+  border-radius: 8px;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.grid > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Image styling */
+.grid img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+  padding:30px;
+}
+
+/* Paragraph */
+.grid p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1rem;
+  padding:20px;
+
+}
+
+/* Link styling */
+.grid a {
+  display: inline-block;
+  text-decoration: none;
+  color: #0070d1;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.grid a:hover {
+  text-decoration: underline;
+}
+
+
+.halldiv01 {
+  width: 100%;
+  height: 80%;
+  /* max-width: 900px; */
+  margin: auto;
+}
+
+.halldiv-image01 {
+  position: relative; /* creates positioning context */
+}
+
+.halldiv-image01 img {
+  width: 100%;
+  display: block;
+}
+
+.halldiv-content01 {
+  position: absolute;
+  top: 60%;
+  
+  color: white;
+  /* text-align: center; */
+  padding: 20px;
+  border-radius: 8px;
+}
+.halldiv-content01 h2{
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.halldiv-content01 p{
+  text-align: left;
+  font-size: 18px;
+  font-weight:300;
+  color: rgba(246, 241, 241, 0.799); /* optional overlay */
+  padding: 10px 0;
+  text-wrap: balance;
+}
+.halldiv-content01 button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: none;
+  background: #f0eeee;
+  color: rgb(27, 26, 26);
+  border-radius: 15px;
+  cursor: pointer;
+}
+.container01 h2{
+  padding: 30px;
+}
